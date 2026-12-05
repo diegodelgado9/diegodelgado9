@@ -40,15 +40,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=diegodelgado9&show_icons=true&theme=tokyonight" alt="Diego's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diegodelgado9&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
-</p>
-
----
-
 ### 📫 Connect with Me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diegodelgadop09@gmail.com)
